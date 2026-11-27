@@ -48,11 +48,33 @@ For each route, the dominant cause (largest share above the ATL hub) is combined
 
 ---
 
-## 3. Impact & Recommendations
+## 3. Findings & Recommendations
 
-- **Where is the problem?** Which Delta routes consistently underperform, and by how much?
-- **What explains it?** Are the gaps tied to carrier delays, weather, NAS, late-arriving aircraft, or particular departure windows?
-- **What should Delta do?** Which changes are worth investigating, and what improvement could reasonably be expected?
+### Where is the problem?
+
+![Reliability gaps](images/gap_chart.png)
+
+10 routes were flagged. The largest gaps are **DCA (−12.7 pts)**, **ORD (−11.3)**, **MIA (−9.9)**, **MCO (−9.5)**, **SFO (−9.5)**, and **EWR (−8.5)** below the ATL hub on-time rate.
+
+Adjusting for departure time barely changes these gaps (e.g. ORD −11.3 → −11.1), so the underperformance is **not** explained by flying late in the day.
+
+### What explains it?
+
+![Delay causes](images/cause_chart.png)
+
+At the ATL hub, delay minutes are 48% carrier, 23% NAS, and 22% late aircraft.
+
+- **NAS delay is the dominant excess cause for 9 of 10 routes.** It is highest at ORD (+25 pts vs hub), EWR (+24), DCA (+22), and SFO (+18), all congested or slot-constrained airports. The problem is mostly at the **destination**, not at ATL.
+- **SNA is the exception:** carrier delay is +10 pts above the hub, pointing to Delta's own operation on that route (crew, aircraft, or turnaround).
+- **Late-aircraft delay is below the hub on every flagged route**, so knock-on delays from earlier flights are not driving these gaps.
+
+### What would I recommend?
+
+1. **Congested destinations (ORD, EWR, DCA, SFO):** Delta cannot control air traffic control, but it can add schedule buffer on these routes and avoid departures that arrive during the destination's peak hours. Closing even half of the gap would bring these routes within about 4–6 pts of the hub.
+2. **SNA:** Since its gap is carrier-driven, it is within Delta's control. Review turnaround times, crew scheduling, and aircraft assignment on this route.
+3. **Florida routes (MIA, MCO, FLL):** NAS is elevated but no single cause dominates. Further analysis by season is needed before recommending changes.
+
+**Limitations:** BTS delay causes are self-reported by airlines, the analysis covers one year, and these hypotheses are not causally tested.
 
 ---
 
